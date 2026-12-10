@@ -1,6 +1,6 @@
 # Suzanne Ammirati
 
-**Senior Technical Writer | Hardware and Software Documentation | Technical Illustration**
+**Senior Technical Writer · Hardware and Software Documentation · Technical Illustration**
 
 Bozeman, Montana · [buicktrek92@gmail.com](mailto:buicktrek92@gmail.com) · [LinkedIn](https://www.linkedin.com/in/suzanne-ammirati)
 

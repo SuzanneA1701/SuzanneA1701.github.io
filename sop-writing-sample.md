@@ -61,6 +61,7 @@ This procedure applies to production builds of left-hand and right-hand hub dyno
 
 ### 7.2 Run up the brake
 
+{: start="6"}
 6. Log in to the computer. Open the shop software, and then open the dyno control program.
 7. Flip the lever to the left, and set the switch to OFF.
 8. Press the orange button, and then press the yellow button to start the brake run-up.
@@ -69,6 +70,7 @@ This procedure applies to production builds of left-hand and right-hand hub dyno
 
 ### 7.3 Mass the brake
 
+{: start="11"}
 11. Open the massing program.
 12. Select the dyno model from the drop-down list.
 13. Record the next production number on the clipboard log and in the massing program.
@@ -79,11 +81,13 @@ This procedure applies to production builds of left-hand and right-hand hub dyno
 
 ### 7.4 Tag the brake
 
+{: start="18"}
 18. Stamp the serial tag, and attach it to the frame with four rivets.
 19. Place the alignment plate on the brake, and stamp the mass number into the frame. Record the four digits after the decimal point.
 
 ### 7.5 Remove the brake from the massing station
 
+{: start="20"}
 20. Disconnect the brake from the massing table.
 21. Attach the crane chains to the eye bolts.
 
@@ -95,6 +99,7 @@ This procedure applies to production builds of left-hand and right-hand hub dyno
 
 **Prerequisite:** Before you start, both completed dynos must be secured in their shipping crate.
 
+{: start="23"}
 23. Set the large test cable and one two-part data cable on the crate.
 24. Use the forklift to move the crate, with both dynos, to the scale.
 25. Separate the two halves of the data cable. Connect one half to a dyno and the other half to the main control box on the massing station.
@@ -107,6 +112,7 @@ This procedure applies to production builds of left-hand and right-hand hub dyno
 
 **Right-hand dyno:** To test the right-hand dyno, continue with steps 32 through 37.
 
+{: start="32"}
 32. Move the CAN cables on the main control box to the second position. A warning appears on the screen once they are connected.
 33. Click **Support > Information**, and then select **Advanced**.
 34. Select the **Drum 2 Retarder Enabled** check box, and clear the **Drum 1** check box.
